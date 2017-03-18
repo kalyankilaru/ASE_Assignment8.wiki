@@ -1,17 +1,7 @@
 
 ## Welcome to the ASE_Assignment8 wiki!
 
-The main objective of this assignment is to extend the application which is done by using Ionic Framework with cordova plugins and to check the performance and statistics by using Y-slow. This Mash up application uses Uclassify and Sentiment API's for getting the movie details and sentiment.The cordova plugins used are the Geo location plugin and the Vibrate plugin..
-
-### WireFrames
-
-The wireframe images of the Login,Registration page and the home page are created by using creatly and below are the screen shots.
-
-![](https://github.com/kalyankilaru/ASE_Assignment7/blob/master/Documentation/Login%20Page.jpg)
-
-![](https://github.com/kalyankilaru/ASE_Assignment7/blob/master/Documentation/Register%20Page.jpg)
-
-![](https://github.com/kalyankilaru/ASE_Assignment7/blob/master/Documentation/home.png)
+The main objective of this assignment is to extend the application which is done by using Ionic Framework with cordova plugins and to check the performance and statistics by using Y-slow. This Mash up application uses Uclassify and Sentiment API's for getting the movie details and sentiment.The cordova plugins used are the Geo location plugin and the Vibrate plugin.
 
 ### Mobile Application - Ionic Framework
 
